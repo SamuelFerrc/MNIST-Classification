@@ -44,6 +44,7 @@ optimizer = optim.Adam(model.parameters(), lr=0.001)
 
 
 
+
 for epoch in range(5):
     for images, labels in train_loader:
 
